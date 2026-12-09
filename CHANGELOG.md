@@ -2,6 +2,11 @@
 
 All notable changes to MiningStats will be documented in this file.
 
+## [1.5.1] - 2026-12-09
+
+### Changed
+- Update to 26.4
+
 ## [1.5.0] - 2026-07-21
 
 ### Fixed

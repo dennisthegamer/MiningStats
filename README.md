@@ -2,10 +2,10 @@
 
 A client-side Fabric and NeoForge mod that tracks mined ores, calculates Fortune bonuses, and displays live stats in a configurable HUD overlay.
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.2-green)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21%20--%2026.4-green)
 ![Mod Loader](https://img.shields.io/badge/Mod%20Loader-Fabric%20%7C%20NeoForge-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Version](https://img.shields.io/badge/Version-1.5.0-orange)
+![Version](https://img.shields.io/badge/Version-1.5.1-orange)
 
 ## Features
 
@@ -41,21 +41,33 @@ A client-side Fabric and NeoForge mod that tracks mined ores, calculates Fortune
 - Golden flash effect when mining Diamonds or Ancient Debris
 - Sound and chat feedback on session reset
 
+## Compatibility
+
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
+
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
+
+¹ Requires NeoForge 26.4.0.0-beta or newer.
+
+- **Fabric API** – required on Fabric
+- **Architectury API** – required on Minecraft 1.21.x (both loaders), not needed on 26.x
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – client-side only, not needed on the server
+
 ## Installation
-
-### Requirements
-- Minecraft 26.2
-- [Fabric Loader](https://fabricmc.net/) >= 0.19.3, or [NeoForge](https://neoforged.net/)
-- [Fabric API](https://modrinth.com/mod/fabric-api) (Fabric only)
-- Java 25+
-
-### Optional
-- [YACL](https://modrinth.com/mod/yacl) (for in-game configuration screen)
-- [Mod Menu](https://modrinth.com/mod/modmenu) (for accessing config via mod list)
 
 ### Steps
 1. Install either Fabric (plus Fabric API) or NeoForge
-2. Download the latest `miningstats-fabric-1.5.0+mc26.2.jar` (or `miningstats-neoforge-1.5.0+mc26.2.jar`) from [Releases](../../releases)
+2. Download the latest `miningstats-fabric-<version>+mc<minecraft>.jar` (or `miningstats-neoforge-…`) matching your Minecraft version from [Releases](../../releases)
 3. Place the JAR in your `.minecraft/mods/` folder
 4. Launch Minecraft
 

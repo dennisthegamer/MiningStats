@@ -10,7 +10,10 @@ displayName = "MiningStats"
 displayURL = "https://modrinth.com/mod/miningstats"
 description = '''Tracks mined ores, calculates Fortune bonus, and displays live stats in a configurable HUD overlay.'''
 authors = "Dennis_thegamer"
+# logoFile fuer aeltere NeoForge-Versionen; iconFile (26.3+) unterdrueckt die Deprecation-
+# Warnung, die auf 26.4.0.0-beta einen Warnungs-Screen oeffnet, der beim Vorlesen crasht.
 logoFile = "assets/miningstats/icon.png"
+iconFile = "assets/miningstats/icon.png"
 
 [[mixins]]
 config = "miningstats.mixins.json"
@@ -18,14 +21,14 @@ config = "miningstats.mixins.json"
 [[dependencies.miningstats]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3.0.0-beta,)"
+versionRange = "[26.4.0.0-beta,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.miningstats]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,26.4)"
+versionRange = "[26.4,26.5)"
 ordering = "NONE"
 side = "CLIENT"
 

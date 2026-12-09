@@ -48,7 +48,7 @@ MiningStats is a lightweight, client-side Fabric and NeoForge mod that gives you
 
 ## ⚙️ Customization
 
-Configure the mod to your preferences via [Mod Menu](https://modrinth.com/mod/modmenu) + [YACL](https://modrinth.com/mod/yacl), or by editing `.minecraft/config/miningstats.json`:
+Configure the mod to your preferences via [YACL](https://modrinth.com/mod/yacl) (opened through [Mod Menu](https://modrinth.com/mod/modmenu) on Fabric, or the **Config** button in the mod list on NeoForge), or by editing `.minecraft/config/miningstats.json`:
 
 - HUD position anywhere on screen — drag editor with saveable presets
 - HUD background opacity
@@ -62,13 +62,25 @@ Configure the mod to your preferences via [Mod Menu](https://modrinth.com/mod/mo
 
 ## 📋 Requirements
 
-- **Minecraft:** 26.2
-- **Fabric Loader:** 0.19.3 or higher — **or** NeoForge
-- **Fabric API:** Required
-- **Java:** 25 or higher
-- **Mod Menu + YACL:** Optional (for in-game config screen)
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
 
----
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
+
+¹ Requires NeoForge 26.4.0.0-beta or newer.
+
+- **Fabric API** – required on Fabric
+- **Architectury API** – required on Minecraft 1.21.x (both loaders), not needed on 26.x
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – client-side only, not needed on the server
 
 ## 🚀 How It Works
 
@@ -121,3 +133,5 @@ Available in **English** and **German**.
 ## 📜 License
 
 This mod is open-source and licensed under the **MIT License**.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/m2JqwTaPO6g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
